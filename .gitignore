@@ -1,0 +1,8 @@
+## .gitignore para proyectos .NET
+bin/
+obj/
+*.user
+.vs/
+*.suo
+*.userprefs
+appsettings.Development.json
